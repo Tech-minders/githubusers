@@ -1,0 +1,19 @@
+function SearchSection() {
+
+    const userInput= (e) => {
+        console.log (e)
+
+        const value= e.target.value;
+        console.log ( "input value is ", value)
+    }
+    return (
+        <div className=" flex justify-center my-4 items-center">
+            <input className="py-0.5 px-2 border" onChange={userInput}/>
+            <button className="rounded px-2 py-1 text-white bg-blue-500 cursor-pointer">
+                Search
+            </button>
+            
+        </div>
+    )
+}
+export default SearchSection
